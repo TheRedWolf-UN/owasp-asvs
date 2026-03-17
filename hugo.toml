@@ -1,0 +1,15 @@
+baseURL = 'https://owasp-asvs.lacuevadelasado.com/'
+languageCode = 'es'
+title = 'OWASP ASVS v5.0'
+theme = 'hugo-book'
+disableLiveReload = true
+
+[params]
+  BookTheme = "dark"
+  BookSearch = true
+  BookToC = true
+  BookSection = "/"
+
+[module]
+  [module.hugoVersion]
+    extended = true
